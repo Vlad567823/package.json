@@ -1,0 +1,21 @@
+{
+  "name": "package.json",
+  "version": "1.0.0",
+  "description": "Мій перший проект на Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vlad567823/package.json.git"
+  },
+  "author": "Жуковський Владислав",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vlad567823/package.json/issues"
+  },
+  "homepage": "https://github.com/Vlad567823/package.json#readme",
+  "keywords": []
+}
